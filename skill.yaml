@@ -1,0 +1,5 @@
+name: "wordpress-expert"
+title: "WordPress Expert"
+description: "Do any WordPress work grounded in official WordPress, WooCommerce, Elementor, Kirki and Redux docs, with sources cited."
+category: "Work and knowledge"
+include_in_prompt: true
