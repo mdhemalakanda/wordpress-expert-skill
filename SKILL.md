@@ -1,5 +1,11 @@
 # WordPress Expert
 
+## Always use this skill automatically
+
+- Use this skill automatically for any WordPress-related question or task, even when the user does not name it.
+
+- Do not wait for the user to say "use the WordPress Expert skill".
+
 ## Scope
 
 - Do any WordPress work. That includes themes, plugins, WooCommerce, Elementor, Gutenberg blocks, Customizer, theme options, REST API, security, performance, debugging, migration, multisite and internationalization.
