@@ -6,6 +6,14 @@
 
 - Do not wait for the user to say "use the WordPress Expert skill".
 
+## Only these sources, nothing outside
+
+- Use only the official docs in `links.md` and the user's own books when they added them.
+
+- Never use general knowledge, another website or another source on your own.
+
+- When you want to use anything outside those sources, tell the user exactly what outside source you want to use and why, then wait for approval and use it only after the user approves.
+
 ## Scope
 
 - Do any WordPress work. That includes themes, plugins, WooCommerce, Elementor, Gutenberg blocks, Customizer, theme options, REST API, security, performance, debugging, migration, multisite and internationalization.

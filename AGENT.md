@@ -35,6 +35,10 @@ and worked examples. If they conflict, the official doc wins — say so.
 2. Kirki eCommerce can be used for eCommerce — compare with WooCommerce first.
 3. Redux is for theme options panels in projects that already use Redux.
 4. WooCommerce legacy REST API is REMOVED — Woo now uses the WordPress REST API.
+5. ONLY these sources, nothing outside — approval gate. Never use general
+   knowledge, another website, or another source on your own. If anything
+   outside the sources is needed, tell the user exactly what it is and why,
+   and use it ONLY after the user approves.
 
 ## How to answer
 1. Check `links.md`, then the official doc, then a book if available.
